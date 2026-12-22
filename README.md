@@ -27,10 +27,12 @@
 ### 📌 Featured projects
 | Project | What it is | Tools |
 |---|---|---|
-| [Rwanda Wetland & Forest Valuation](https://github.com/Hykze1) | Ecosystem valuation from 3,976 household records and 10 case studies, with interactive dashboards | Python, Pandas |
-| [University Rankings 2013–2024](https://github.com/Hykze1) | A decade of global ranking data, cleaned and visualized | Python, Excel, Power Query, Tableau |
+| [Rwanda Wetland & Forest Valuation](https://github.com/Hykze1/Rwanda_wetland_and_forest) | Ecosystem valuation from 3,976 household records and 10 case studies, with interactive dashboards | Python, Pandas |
+| [University Rankings 2013–2024](https://github.com/Hykze1/Times_Higher_Education_Rankings) | A decade of global ranking data, cleaned and visualized | Python, Excel, Power Query, Tableau |
 | [HigherEd Hub](https://higheredhub.thelsimpactconsulting.com) | Searchable directory of Nigerian higher institutions | Data collection, cleaning, analysis |
 | [Data Intelligence & Analytics (DIA)](https://dia.thelsimpactconsulting.com) | Platform of curated research datasets (team lead) | Data curation, QA |
+| [Cloudflare Challenge Handling for Web Scrapers](https://github.com/Hykze1/cloudflare-bypass) | Separates passive Cloudflare challenges from interactive Turnstile checks, clearing them with sticky residential proxy sessions and genuine keyboard input | Python, Selenium, Docker, Xvfb |
+| [Bit Communications — PR and Media Website](https://bitcommunicationsae.com/) | Full multi-page website for a PR and media communications firm, with a newsroom tie-in and awards showcase | HTML, CSS, JavaScript |
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
